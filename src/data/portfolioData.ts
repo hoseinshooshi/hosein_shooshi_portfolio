@@ -412,7 +412,7 @@ export const DRIVE_CATEGORIES: DriveCategory[] = [
     description:
       'مجموعه اتودها و طرح‌های اولیه طراحی لوگو که مراحل ایده‌پردازی، بررسی فرم و توسعه کانسپت‌های بصری را نشان می‌دهد.',
     folderUrl: 'https://drive.google.com/drive/folders/19Iw21P-EU7Y4hK2R28vCsj1bAR6bQSnK?usp=sharing',
-    fileCountText: '15 فایل اتود طراحی لوگو',
+    fileCountText: '18 فایل اتود طراحی لوگو',
     tags: ['طراحی لوگو', 'اتود', 'هویت بصری', 'ایده‌پردازی'],
     coverGradient: 'from-[#66493e] to-[#42382e]',
     iconName: 'PenTool'
@@ -605,6 +605,22 @@ export const PROJECT_WEBSITES: ProjectPreview[] = [
     previewImage: '/Papyrus.png',
     categoryBadge: 'نرم افزار نوت‌نویسی و تسک‌ها  به همراه تایمر پومودورو',
     colorAccent: '#42382e'
+  }, 
+  {
+    id: 'sales kahrid it',
+    title: 'sales managment',
+    url: 'https://sales.kharidit.com/',
+    previewImage: '/sales_kharidIT.png',
+    categoryBadge: 'سامانه درخواست پیش فاکتور',
+    colorAccent: '#ffdfb5'
+  },
+  {
+    id: 'FoRTE',
+    title: 'hand orthosis design',
+    url: 'https://forte-tau.vercel.app/',
+    previewImage: '/FORTE.png',
+    categoryBadge: 'سامانه طراحی ارتز دست',
+    colorAccent: '#ffdfb5'
   }
 ];
 
